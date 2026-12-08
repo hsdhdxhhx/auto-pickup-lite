@@ -1,0 +1,21 @@
+name: AutoPickupLite
+version: '${version}'
+main: io.github.hsdhdxhhx.autopickup.AutoPickupLite
+api-version: '1.21'
+description: Automatically moves block and mob drops directly into the player's inventory.
+author: hsdhdxhhx
+
+commands:
+  autopickup:
+    description: Toggle automatic item pickup or reload configuration.
+    usage: /<command> <toggle|reload>
+    aliases:
+      - ap
+
+permissions:
+  autopickup.use:
+    description: Allows automatic pickup of block and mob drops and using /autopickup toggle.
+    default: true
+  autopickup.admin:
+    description: Allows reloading the AutoPickupLite configuration.
+    default: op

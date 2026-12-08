@@ -1,0 +1,17 @@
+# Whether auto-pickup is enabled for players by default
+enabled-by-default: true
+
+# Automatically collect drops from broken blocks
+block-drops: true
+
+# Automatically collect drops from mobs killed by a player
+mob-drops: true
+
+# Automatically collect XP from broken blocks and mob kills
+auto-xp: true
+
+# Show an action bar warning when a player's inventory is full
+full-inventory-warning: true
+
+# Worlds where auto-pickup is disabled
+disabled-worlds: []
